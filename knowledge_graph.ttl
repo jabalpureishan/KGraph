@@ -1,0 +1,140 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ex: <http://example.org/kg#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/kg#.DS_Store> a ex:Document ;
+    rdfs:label ".DS_Store"^^xsd:string ;
+    ex:fileSizeKB "6.0"^^xsd:float ;
+    ex:textExcerpt "[UNSUPPORTED FILE TYPE: ds_store]"^^xsd:string ;
+    dcterms:created "2025-10-23T00:21:31.843756"^^xsd:dateTime ;
+    dcterms:format "ds_store"^^xsd:string ;
+    dcterms:modified "2025-10-23T00:21:31.843756"^^xsd:dateTime .
+
+ex:Customer-Engagement-and-Satisfaction-Analysis.pptx a ex:Document ;
+    rdfs:label "Customer-Engagement-and-Satisfaction-Analysis.pptx"^^xsd:string ;
+    ex:fileSizeKB "6580.84"^^xsd:float ;
+    ex:textExcerpt """Slide 1:
+Customer Engagement and Satisfaction Analysis
+A comprehensive examination of user behavior patterns, satisfaction metrics, and engagement trends across multiple touchpoints
+
+Slide 2:
+Dataset Overview
+Key Metrics Analyzed
+App login frequency and session duration
+Self-service utilization rates
+Customer satisfaction scores
+Support chat sentiment analysis
+KYC completion metrics
+Referral conversion patterns
+
+Slide 3:
+Monthly Engagement Trends: Login Frequency & Session Duration
+Login Frequen"""^^xsd:string ;
+    dcterms:created "2025-10-23T00:36:17.249083"^^xsd:dateTime ;
+    dcterms:format "pptx"^^xsd:string ;
+    dcterms:modified "2025-10-22T14:37:45.622545"^^xsd:dateTime .
+
+ex:Data.xlsx a ex:Document ;
+    rdfs:label "Data.xlsx"^^xsd:string ;
+    ex:fileSizeKB "870.6"^^xsd:float ;
+    ex:textExcerpt """{
+  "Sheet1": {
+    "columns": [
+      "client_id",
+      "borrower_age",
+      "education_level",
+      "employment_type",
+      "marital_status",
+      "digital_engagement_score",
+      "previous_loan_count",
+      "on_time_payment_ratio",
+      "complaint_flag",
+      "loan_channel",
+      "customer_since_year",
+      "ai_risk_score",
+      "fraud_probability",
+      "early_repayment_likelihood",
+      "delinquency_risk_band",
+      "portfolio_segment",
+      "urban_rural_flag",
+      "branch"""^^xsd:string ;
+    dcterms:created "2025-10-22T12:11:02.881228"^^xsd:dateTime ;
+    dcterms:format "xlsx"^^xsd:string ;
+    dcterms:modified "2025-10-22T11:51:08.289365"^^xsd:dateTime .
+
+ex:Loan.csv a ex:Document ;
+    rdfs:label "Loan.csv"^^xsd:string ;
+    ex:fileSizeKB "234453.09"^^xsd:float ;
+    ex:textExcerpt """{
+  "columns": [
+    "Unnamed: 0",
+    "id",
+    "member_id",
+    "loan_amnt",
+    "funded_amnt",
+    "funded_amnt_inv",
+    "term",
+    "int_rate",
+    "installment",
+    "grade",
+    "sub_grade",
+    "emp_title",
+    "emp_length",
+    "home_ownership",
+    "annual_inc",
+    "verification_status",
+    "issue_d",
+    "loan_status",
+    "pymnt_plan",
+    "url",
+    "desc",
+    "purpose",
+    "title",
+    "zip_code",
+    "addr_state",
+    "dti",
+    "delinq_2yrs",
+    "earliest_cr_line",
+    "inq_"""^^xsd:string ;
+    dcterms:created "2025-10-22T12:05:07.104365"^^xsd:dateTime ;
+    dcterms:format "csv"^^xsd:string ;
+    dcterms:modified "2024-08-09T16:45:54"^^xsd:dateTime .
+
+ex:Business_Requirement_Document.pdf a ex:Document ;
+    rdfs:label "Business Requirement Document.pdf"^^xsd:string ;
+    ex:fileSizeKB "5.43"^^xsd:float ;
+    ex:relatedTo ex:Technical_Requirement.docx ;
+    ex:similarityScore "0.277"^^xsd:float ;
+    ex:textExcerpt """Business Requirements Document (BRD)
+AI-Enabled Loan Management & Risk Intelligence Platform
+Version: 1.0
+Date: October 2025
+Prepared by: Data Systems Innovation Team, FinSure Analytics Pvt. Ltd.
+Part 1: Executive Summary & Project Overview
+Project Title: AI-Enabled Loan Management & Risk Intelligence Platform
+1. Executive Summary
+FinSure Analytics aims to build a next-generation loan management platform integrating a web-based application
+with historical loan data insights and advanced analytic"""^^xsd:string ;
+    dcterms:created "2025-10-22T17:25:12.875637"^^xsd:dateTime ;
+    dcterms:format "pdf"^^xsd:string ;
+    dcterms:modified "2025-10-22T11:32:59.155822"^^xsd:dateTime .
+
+ex:Technical_Requirement.docx a ex:Document ;
+    rdfs:label "Technical_Requirement.docx"^^xsd:string ;
+    ex:fileSizeKB "37.49"^^xsd:float ;
+    ex:relatedTo ex:Business_Requirement_Document.pdf ;
+    ex:similarityScore "0.277"^^xsd:float ;
+    ex:textExcerpt """1. Introduction
+The Loan Management System is a web-based application designed to streamline and automate the loan application, approval, and repayment processes. Built with Laravel and Tailwind CSS, it offers a user-friendly interface and robust backend functionalities.
+2. Prerequisites
+Before setting up the application, ensure you have the following installed:
+
+PHP: Version 8.2 or higher
+Composer: Dependency management tool for PHP
+Node.js: JavaScript runtime
+NPM/Yarn: Package managers for Jav"""^^xsd:string ;
+    dcterms:created "2025-10-22T17:25:12.876708"^^xsd:dateTime ;
+    dcterms:format "docx"^^xsd:string ;
+    dcterms:modified "2025-10-22T12:00:02.455854"^^xsd:dateTime .
+

@@ -1,0 +1,213 @@
+{
+  "nodes": [
+    {
+      "key": "Business_Requirement_Document.Content2",
+      "label": "Business_Requirement_Document.Content2"
+    },
+    {
+      "key": "Loan.Content2",
+      "label": "Loan.Content2"
+    },
+    {
+      "key": "Technical_Requirement.Content1",
+      "label": "Technical_Requirement.Content1"
+    },
+    {
+      "key": "Customer-Engagement-and-Satisfaction-Analysis.Content1",
+      "label": "Customer-Engagement-and-Satisfaction-Analysis.Content1"
+    },
+    {
+      "key": "Data.Content1",
+      "label": "Data.Content1"
+    },
+    {
+      "key": "Loan.Content3",
+      "label": "Loan.Content3"
+    },
+    {
+      "key": "Loan.Content4",
+      "label": "Loan.Content4"
+    },
+    {
+      "key": "Loan.Content1",
+      "label": "Loan.Content1"
+    },
+    {
+      "key": "Loan.Content5",
+      "label": "Loan.Content5"
+    },
+    {
+      "key": "Business_Requirement_Document.Content1",
+      "label": "Business_Requirement_Document.Content1"
+    },
+    {
+      "key": "Customer-Engagement-and-Satisfaction-Analysis.Content2",
+      "label": "Customer-Engagement-and-Satisfaction-Analysis.Content2"
+    },
+    {
+      "key": "Technical_Requirement.Content2",
+      "label": "Technical_Requirement.Content2"
+    },
+    {
+      "key": "Data.Content2",
+      "label": "Data.Content2"
+    }
+  ],
+  "edges": [
+    {
+      "source": "Loan.Content3",
+      "target": "Technical_Requirement.Content1",
+      "weight": 0.616
+    },
+    {
+      "source": "Loan.Content4",
+      "target": "Data.Content1",
+      "weight": 0.861
+    },
+    {
+      "source": "Loan.Content3",
+      "target": "Loan.Content4",
+      "weight": 0.616
+    },
+    {
+      "source": "Loan.Content1",
+      "target": "Data.Content1",
+      "weight": 0.646
+    },
+    {
+      "source": "Loan.Content1",
+      "target": "Data.Content2",
+      "weight": 0.646
+    },
+    {
+      "source": "Loan.Content1",
+      "target": "Loan.Content3",
+      "weight": 0.646
+    },
+    {
+      "source": "Loan.Content3",
+      "target": "Loan.Content5",
+      "weight": 0.616
+    },
+    {
+      "source": "Loan.Content1",
+      "target": "Loan.Content4",
+      "weight": 0.646
+    },
+    {
+      "source": "Loan.Content3",
+      "target": "Data.Content2",
+      "weight": 0.616
+    },
+    {
+      "source": "Loan.Content4",
+      "target": "Loan.Content5",
+      "weight": 0.861
+    },
+    {
+      "source": "Loan.Content2",
+      "target": "Data.Content2",
+      "weight": 0.674
+    },
+    {
+      "source": "Loan.Content2",
+      "target": "Data.Content1",
+      "weight": 0.674
+    },
+    {
+      "source": "Loan.Content1",
+      "target": "Loan.Content5",
+      "weight": 0.646
+    },
+    {
+      "source": "Loan.Content2",
+      "target": "Loan.Content3",
+      "weight": 0.674
+    },
+    {
+      "source": "Technical_Requirement.Content1",
+      "target": "Technical_Requirement.Content2",
+      "weight": 0.748
+    },
+    {
+      "source": "Business_Requirement_Document.Content2",
+      "target": "Technical_Requirement.Content2",
+      "weight": 0.55
+    },
+    {
+      "source": "Customer-Engagement-and-Satisfaction-Analysis.Content1",
+      "target": "Customer-Engagement-and-Satisfaction-Analysis.Content2",
+      "weight": 0.816
+    },
+    {
+      "source": "Business_Requirement_Document.Content2",
+      "target": "Technical_Requirement.Content1",
+      "weight": 0.55
+    },
+    {
+      "source": "Loan.Content2",
+      "target": "Technical_Requirement.Content1",
+      "weight": 0.674
+    },
+    {
+      "source": "Loan.Content4",
+      "target": "Data.Content2",
+      "weight": 0.861
+    },
+    {
+      "source": "Loan.Content2",
+      "target": "Loan.Content4",
+      "weight": 0.674
+    },
+    {
+      "source": "Loan.Content3",
+      "target": "Business_Requirement_Document.Content1",
+      "weight": 0.616
+    },
+    {
+      "source": "Business_Requirement_Document.Content1",
+      "target": "Technical_Requirement.Content1",
+      "weight": 0.791
+    },
+    {
+      "source": "Data.Content1",
+      "target": "Data.Content2",
+      "weight": 0.747
+    },
+    {
+      "source": "Loan.Content2",
+      "target": "Loan.Content5",
+      "weight": 0.674
+    },
+    {
+      "source": "Loan.Content3",
+      "target": "Business_Requirement_Document.Content2",
+      "weight": 0.616
+    },
+    {
+      "source": "Loan.Content2",
+      "target": "Business_Requirement_Document.Content2",
+      "weight": 0.674
+    },
+    {
+      "source": "Loan.Content1",
+      "target": "Loan.Content2",
+      "weight": 0.646
+    },
+    {
+      "source": "Loan.Content5",
+      "target": "Data.Content2",
+      "weight": 0.526
+    },
+    {
+      "source": "Loan.Content5",
+      "target": "Data.Content1",
+      "weight": 0.526
+    },
+    {
+      "source": "Business_Requirement_Document.Content1",
+      "target": "Business_Requirement_Document.Content2",
+      "weight": 0.791
+    }
+  ]
+}

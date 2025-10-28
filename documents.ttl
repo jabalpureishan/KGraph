@@ -1,0 +1,398 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ex: <http://example.org/kg#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/kg#Loan> a ex:Document ;
+    rdfs:label "Loan.csv"^^xsd:string ;
+    ex:fileSizeKB "234453.09"^^xsd:float ;
+    ex:textExcerpt """{
+  "columns": [
+    "Unnamed: 0",
+    "id",
+    "member_id",
+    "loan_amnt",
+    "funded_amnt",
+    "funded_amnt_inv",
+    "term",
+    "int_rate",
+    "installment",
+    "grade",
+    "sub_grade",
+    "emp_title",
+    "emp_length",
+    "home_ownership",
+    "annual_inc",
+    "verification_status",
+    "issue_d",
+    "loan_status",
+    "pymnt_plan",
+    "url",
+    "desc",
+    "purpose",
+    "title",
+    "zip_code",
+    "addr_state",
+    "dti",
+    "delinq_2yrs",
+    "earliest_cr_line",
+    "inq_last_6mths",
+    "mths_since_last_delinq",
+    "mths_since_last_record",
+    "open_acc",
+    "pub_rec",
+    "revol_bal",
+    "revol_util",
+    "total_acc",
+    "initial_list_status",
+    "out_prncp",
+    "out_prncp_inv",
+    "total_pymnt",
+    "total_pymnt_inv",
+    "total_rec_prncp",
+    "total_rec_int",
+    "total_rec_late_fee",
+    "recoveries",
+    "collection_recovery_fee",
+    "last_pymnt_d",
+    "last_pymnt_amnt",
+    "next_pymnt_d",
+    "last_credit_pull_d",
+    "collections_12_mths_ex_med",
+    "mths_since_last_major_derog",
+    "policy_code",
+    "application_type",
+    "annual_inc_joint",
+    "dti_joint",
+    "verification_status_joint",
+    "acc_now_delinq",
+    "tot_coll_amt",
+    "tot_cur_bal",
+    "open_acc_6m",
+    "open_il_6m",
+    "open_il_12m",
+    "open_il_24m",
+    "mths_since_rcnt_il",
+    "total_bal_il",
+    "il_util",
+    "open_rv_12m",
+    "open_rv_24m",
+    "max_bal_bc",
+    "all_util",
+    "total_rev_hi_lim",
+    "inq_fi",
+    "total_cu_tl",
+    "inq_last_12m"
+  ],
+  "row_count": 466285,
+  "sample_rows": [
+    {
+      "Unnamed: 0": 0,
+      "id": 1077501,
+      "member_id": 1296599,
+      "loan_amnt": 5000,
+      "funded_amnt": 5000,
+      "funded_amnt_inv": 4975.0,
+      "term": " 36 months",
+      "int_rate": 10.65,
+      "installment": 162.87,
+      "grade": "B",
+      "sub_grade": "B2",
+      "emp_title": NaN,
+      "emp_length": "10+ years",
+      "home_ownership": "RENT",
+      "annual_inc": 24000.0,
+      "verification_status": "Verified",
+  """^^xsd:string ;
+    ex:fullContentPath "/Users/ishanjabalpure/Documents/KGraph/extracted_documents.json"^^xsd:string ;
+    dcterms:created "2025-10-22T12:05:07.104365"^^xsd:dateTime ;
+    dcterms:modified "2025-10-22T12:05:07.104365"^^xsd:dateTime ;
+    dcterms:format "csv"^^xsd:string .
+
+<http://example.org/kg#DS_Store> a ex:Document ;
+    rdfs:label ".DS_Store"^^xsd:string ;
+    ex:fileSizeKB "6.0"^^xsd:float ;
+    ex:textExcerpt """[UNSUPPORTED FILE TYPE: ds_store]"""^^xsd:string ;
+    ex:fullContentPath "/Users/ishanjabalpure/Documents/KGraph/extracted_documents.json"^^xsd:string ;
+    dcterms:created "2025-10-23T00:21:31.843756"^^xsd:dateTime ;
+    dcterms:modified "2025-10-23T00:21:31.843756"^^xsd:dateTime ;
+    dcterms:format "ds_store"^^xsd:string .
+
+<http://example.org/kg#Business_Requirement_Document> a ex:Document ;
+    rdfs:label "Business Requirement Document.pdf"^^xsd:string ;
+    ex:fileSizeKB "5.43"^^xsd:float ;
+    ex:textExcerpt """Business Requirements Document (BRD)
+AI-Enabled Loan Management & Risk Intelligence Platform
+Version: 1.0
+Date: October 2025
+Prepared by: Data Systems Innovation Team, FinSure Analytics Pvt. Ltd.
+Part 1: Executive Summary & Project Overview
+Project Title: AI-Enabled Loan Management & Risk Intelligence Platform
+1. Executive Summary
+FinSure Analytics aims to build a next-generation loan management platform integrating a web-based application
+with historical loan data insights and advanced analytics. The system leverages the open-source Loan
+Management System repo on GitHub as its functional core and the Bank Loan Dataset (2014–2017) to drive
+AI-based credit evaluation, risk classification, and portfolio analytics.
+Key outcomes include:
+- Automated loan application lifecycle from submission to repayment.
+- AI-powered decision support using historical data to predict loan approvals and defaults.
+- Knowledge graph linking borrowers, loans, risk factors, and time trends for multi-node insights.
+- Realistic simulation of banking portfolio using historical dataset.
+2. Project Purpose and Objectives
+Purpose: Streamline loan operations, enhance decision accuracy via AI analytics, and provide operational
+transparency through knowledge graph insights.
+Objectives:
+- Reduce manual loan approval processing time by 50%.
+- Achieve predictive accuracy of ‡85% in credit decision models.
+- Build a knowledge graph covering 100k+ loans with relationships: borrower-loan, loan-purpose, risk factor,
+region, time.
+- Provide automated monthly portfolio risk reports.
+- Ensure full audit trail for regulatory compliance.
+3. Background and Context
+Global financial institutions face pressure to approve loans efficiently while managing credit risk. Traditional
+systems are fragmented and lack analytics integration. Combining the Loan Management System app with the
+Bank Loan Dataset (2014–2017) enables a modern, data-driven platform for loan management, risk assessment,
+and reporting.
+4. Scope Overvi"""^^xsd:string ;
+    ex:fullContentPath "/Users/ishanjabalpure/Documents/KGraph/extracted_documents.json"^^xsd:string ;
+    dcterms:created "2025-10-22T17:25:12.875637"^^xsd:dateTime ;
+    dcterms:modified "2025-10-22T17:25:12.875637"^^xsd:dateTime ;
+    dcterms:format "pdf"^^xsd:string .
+
+<http://example.org/kg#Technical_Requirement> a ex:Document ;
+    rdfs:label "Technical_Requirement.docx"^^xsd:string ;
+    ex:fileSizeKB "37.49"^^xsd:float ;
+    ex:textExcerpt """1. Introduction
+The Loan Management System is a web-based application designed to streamline and automate the loan application, approval, and repayment processes. Built with Laravel and Tailwind CSS, it offers a user-friendly interface and robust backend functionalities.
+2. Prerequisites
+Before setting up the application, ensure you have the following installed:
+
+PHP: Version 8.2 or higher
+Composer: Dependency management tool for PHP
+Node.js: JavaScript runtime
+NPM/Yarn: Package managers for JavaScript
+MySQL: Database server
+3. Installation Guide
+Step 1: Clone the Repository
+git clone https://github.com/chandachewe10/loan-management-system.git
+cd loan-management-system
+
+Step 2: Install PHP Dependencies
+composer install
+
+Step 3: Set Up Environment File
+cp .env.example .env
+
+Edit the .env file to configure your database and mail settings.
+
+Step 4: Generate Application Key
+php artisan key:generate
+
+Step 5: Run Migrations
+php artisan migrate
+
+Step 6: Create Super Admin User
+php artisan shield:super-admin
+
+Step 7: Install Roles and Permissions
+php artisan shield:install
+php artisan shield:generate --all
+
+Step 8: Start the Development Server
+php artisan serve
+4. Features Overview
+Loan Management: Add, update, and track loans.
+
+Wallet Integration: Manage different types of wallets and transfer funds.
+
+Loan Application Form: Customizable fields for borrower information.
+
+Automated Approval Process: Define criteria and workflows for loan approvals.
+
+Repayment Tracking: Monitor loan repayments and send reminders.
+
+Role-Based Access Control: Manage user permissions and roles.
+
+Email Notifications: Send loan agreement and settlement forms via email.
+
+Reporting: View and export loan statuses and payment histories.
+5. Folder Structure
+app/: Contains the core application logic.
+bootstrap/: Initializes the application.
+config/: Configuration files.
+database/: Database migrations and seeders.
+lang/: Language files.
+public/: Publicly accessible files like images and assets.
+resources"""^^xsd:string ;
+    ex:fullContentPath "/Users/ishanjabalpure/Documents/KGraph/extracted_documents.json"^^xsd:string ;
+    dcterms:created "2025-10-22T17:25:12.876708"^^xsd:dateTime ;
+    dcterms:modified "2025-10-22T17:25:12.876708"^^xsd:dateTime ;
+    dcterms:format "docx"^^xsd:string .
+
+<http://example.org/kg#Data> a ex:Document ;
+    rdfs:label "Data.xlsx"^^xsd:string ;
+    ex:fileSizeKB "870.6"^^xsd:float ;
+    ex:textExcerpt """{
+  "Sheet1": {
+    "columns": [
+      "client_id",
+      "borrower_age",
+      "education_level",
+      "employment_type",
+      "marital_status",
+      "digital_engagement_score",
+      "previous_loan_count",
+      "on_time_payment_ratio",
+      "complaint_flag",
+      "loan_channel",
+      "customer_since_year",
+      "ai_risk_score",
+      "fraud_probability",
+      "early_repayment_likelihood",
+      "delinquency_risk_band",
+      "portfolio_segment",
+      "urban_rural_flag",
+      "branch_id",
+      "review_completion_days",
+      "recent_fraud_flag"
+    ],
+    "row_count": 10000,
+    "sample_rows": [
+      {
+        "client_id": "C107217",
+        "borrower_age": 33,
+        "education_level": "High School",
+        "employment_type": "Contractor",
+        "marital_status": "Single",
+        "digital_engagement_score": 86,
+        "previous_loan_count": 2,
+        "on_time_payment_ratio": 0.126,
+        "complaint_flag": 1,
+        "loan_channel": "Mobile App",
+        "customer_since_year": 2021,
+        "ai_risk_score": 0.8267,
+        "fraud_probability": 0.1149,
+        "early_repayment_likelihood": 0.0,
+        "delinquency_risk_band": "Very High",
+        "portfolio_segment": "High-Risk-Exposure",
+        "urban_rural_flag": "Urban",
+        "branch_id": "BR003",
+        "review_completion_days": 7,
+        "recent_fraud_flag": 0
+      },
+      {
+        "client_id": "C108291",
+        "borrower_age": 24,
+        "education_level": "High School",
+        "employment_type": "Salaried",
+        "marital_status": "Married",
+        "digital_engagement_score": 69,
+        "previous_loan_count": 1,
+        "on_time_payment_ratio": 0.299,
+        "complaint_flag": 0,
+        "loan_channel": "Web Portal",
+        "customer_since_year": 2019,
+        "ai_risk_score": 0.6599,
+        "fraud_probability": 0.0,
+        "early_repayment_likelihood": 0.226,
+        "delinquency_risk_band": "Very High",
+        "portfolio_segment": "High-Risk-Exposure",
+        "urb"""^^xsd:string ;
+    ex:fullContentPath "/Users/ishanjabalpure/Documents/KGraph/extracted_documents.json"^^xsd:string ;
+    dcterms:created "2025-10-22T12:11:02.881228"^^xsd:dateTime ;
+    dcterms:modified "2025-10-22T12:11:02.881228"^^xsd:dateTime ;
+    dcterms:format "xlsx"^^xsd:string .
+
+<http://example.org/kg#Customer-Engagement-and-Satisfaction-Analysis> a ex:Document ;
+    rdfs:label "Customer-Engagement-and-Satisfaction-Analysis.pptx"^^xsd:string ;
+    ex:fileSizeKB "6580.84"^^xsd:float ;
+    ex:textExcerpt """Slide 1:
+Customer Engagement and Satisfaction Analysis
+A comprehensive examination of user behavior patterns, satisfaction metrics, and engagement trends across multiple touchpoints
+
+Slide 2:
+Dataset Overview
+Key Metrics Analyzed
+App login frequency and session duration
+Self-service utilization rates
+Customer satisfaction scores
+Support chat sentiment analysis
+KYC completion metrics
+Referral conversion patterns
+
+Slide 3:
+Monthly Engagement Trends: Login Frequency & Session Duration
+Login Frequency
+Monthly average ranges from 14.42 to 15.34, with a mean of 14.91, indicating stable user engagement throughout 2025
+Session Duration
+Average duration spans 913.6 to 950.3 seconds (mean: 936.1 sec), showing minor fluctuations and consistent interaction patterns
+Key Insight
+Both metrics demonstrate remarkable stability with minimal seasonal variation, suggesting predictable user behavior
+
+Slide 4:
+Self-Service Rate vs. Customer Satisfaction
+-0.014
+Correlation Coefficient
+Negligible relationship detected
+Analysis Findings
+The scatter plot reveals a random distribution with no meaningful correlation between self-service rate and satisfaction scores. This suggests that increasing self-service options alone won't significantly impact customer satisfaction.
+Implication: Focus on quality of self-service experiences rather than quantity
+
+Slide 5:
+Referral Conversion Rate Analysis
+Correlation Finding
+Pearson coefficient of -0.000238 indicates virtually no linear relationship between referral conversion and satisfaction scores
+Pattern Observation
+Random scatter distribution confirms that satisfaction levels don't directly drive referral success
+Root Cause Hypothesis
+Anomalies likely stem from external factors such as marketing campaigns, incentive structures, or competitive landscape shifts
+
+Slide 6:
+Support Chat Sentiment Impact on Satisfaction
+4.00
+Positive Sentiment
+Highest satisfaction score
+3.98
+Negative Sentiment
+Middle-range score
+3.97
+Neutral Sentiment
+Lowest satisfaction sco"""^^xsd:string ;
+    ex:fullContentPath "/Users/ishanjabalpure/Documents/KGraph/extracted_documents.json"^^xsd:string ;
+    dcterms:created "2025-10-23T00:36:17.249083"^^xsd:dateTime ;
+    dcterms:modified "2025-10-23T00:36:17.249083"^^xsd:dateTime ;
+    dcterms:format "pptx"^^xsd:string .
+
+# --- Semantic Similarity Relationships ---
+
+<http://example.org/kg#Loan.Content1> ex:isSemanticallySimilarTo <http://example.org/kg#Loan.Content2> ; ex:similarityScore "0.646"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content1> ex:isSemanticallySimilarTo <http://example.org/kg#Loan.Content3> ; ex:similarityScore "0.597"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content1> ex:isSemanticallySimilarTo <http://example.org/kg#Loan.Content4> ; ex:similarityScore "0.872"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content1> ex:isSemanticallySimilarTo <http://example.org/kg#Loan.Content5> ; ex:similarityScore "0.754"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content1> ex:isSemanticallySimilarTo <http://example.org/kg#Data.Content1> ; ex:similarityScore "0.714"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content1> ex:isSemanticallySimilarTo <http://example.org/kg#Data.Content2> ; ex:similarityScore "0.870"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content2> ex:isSemanticallySimilarTo <http://example.org/kg#Loan.Content3> ; ex:similarityScore "0.674"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content2> ex:isSemanticallySimilarTo <http://example.org/kg#Loan.Content4> ; ex:similarityScore "0.712"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content2> ex:isSemanticallySimilarTo <http://example.org/kg#Loan.Content5> ; ex:similarityScore "0.675"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content2> ex:isSemanticallySimilarTo <http://example.org/kg#Business_Requirement_Document.Content2> ; ex:similarityScore "0.495"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content2> ex:isSemanticallySimilarTo <http://example.org/kg#Technical_Requirement.Content1> ; ex:similarityScore "0.497"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content2> ex:isSemanticallySimilarTo <http://example.org/kg#Data.Content1> ; ex:similarityScore "0.512"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content2> ex:isSemanticallySimilarTo <http://example.org/kg#Data.Content2> ; ex:similarityScore "0.691"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content3> ex:isSemanticallySimilarTo <http://example.org/kg#Loan.Content4> ; ex:similarityScore "0.616"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content3> ex:isSemanticallySimilarTo <http://example.org/kg#Loan.Content5> ; ex:similarityScore "0.617"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content3> ex:isSemanticallySimilarTo <http://example.org/kg#Business_Requirement_Document.Content1> ; ex:similarityScore "0.458"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content3> ex:isSemanticallySimilarTo <http://example.org/kg#Business_Requirement_Document.Content2> ; ex:similarityScore "0.460"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content3> ex:isSemanticallySimilarTo <http://example.org/kg#Technical_Requirement.Content1> ; ex:similarityScore "0.463"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content3> ex:isSemanticallySimilarTo <http://example.org/kg#Data.Content2> ; ex:similarityScore "0.649"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content4> ex:isSemanticallySimilarTo <http://example.org/kg#Loan.Content5> ; ex:similarityScore "0.861"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content4> ex:isSemanticallySimilarTo <http://example.org/kg#Data.Content1> ; ex:similarityScore "0.671"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content4> ex:isSemanticallySimilarTo <http://example.org/kg#Data.Content2> ; ex:similarityScore "0.850"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content5> ex:isSemanticallySimilarTo <http://example.org/kg#Data.Content1> ; ex:similarityScore "0.526"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Loan.Content5> ex:isSemanticallySimilarTo <http://example.org/kg#Data.Content2> ; ex:similarityScore "0.735"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Business_Requirement_Document.Content1> ex:isSemanticallySimilarTo <http://example.org/kg#Business_Requirement_Document.Content2> ; ex:similarityScore "0.791"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Business_Requirement_Document.Content1> ex:isSemanticallySimilarTo <http://example.org/kg#Technical_Requirement.Content1> ; ex:similarityScore "0.548"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Business_Requirement_Document.Content2> ex:isSemanticallySimilarTo <http://example.org/kg#Technical_Requirement.Content1> ; ex:similarityScore "0.550"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Business_Requirement_Document.Content2> ex:isSemanticallySimilarTo <http://example.org/kg#Technical_Requirement.Content2> ; ex:similarityScore "0.485"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Technical_Requirement.Content1> ex:isSemanticallySimilarTo <http://example.org/kg#Technical_Requirement.Content2> ; ex:similarityScore "0.748"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Data.Content1> ex:isSemanticallySimilarTo <http://example.org/kg#Data.Content2> ; ex:similarityScore "0.747"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
+<http://example.org/kg#Customer-Engagement-and-Satisfaction-Analysis.Content1> ex:isSemanticallySimilarTo <http://example.org/kg#Customer-Engagement-and-Satisfaction-Analysis.Content2> ; ex:similarityScore "0.816"^^xsd:float ; rdfs:comment "Documents share similar content or structure."^^xsd:string .
